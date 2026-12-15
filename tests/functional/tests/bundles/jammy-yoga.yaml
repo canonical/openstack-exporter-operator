@@ -28,7 +28,7 @@ applications:
     channel: latest/edge
   mysql:
     charm: mysql-innodb-cluster
-    channel: latest/edge
+    channel: 8.0/stable
     options:
       source: *openstack-origin
     num_units: 3
